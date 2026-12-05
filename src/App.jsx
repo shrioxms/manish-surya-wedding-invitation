@@ -53,7 +53,7 @@ export default function App() {
         <WeddingCelebrations />
 
         {/* SECTION 3: Dress Code (Golden Clothing Rack) */}
-        <DressCode />
+        {/* <DressCode /> */}
 
         {/* SECTION 7: RSVP (Burgundy Envelope & Deckle Card) */}
         {/* <RSVP /> */}
