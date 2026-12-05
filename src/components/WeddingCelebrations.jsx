@@ -55,13 +55,13 @@ export default function WeddingCelebrations() {
                 <p className="ss-ev-date">{event.date}</p>
                 <p className="ss-ev-time">{event.time}</p>
 
-                {/* <div className="ss-ev-venue-block">
+                <div className="ss-ev-venue-block">
                   <span className="ss-ev-venue-label">VENUE</span>
                   <p className="ss-ev-venue-name">{event.venueName}</p>
                   <p className="ss-ev-venue-addr">{event.venueAddress}</p>
-                </div> */}
+                </div>
 
-                {/* <a
+                <a
                   href={event.mapUrl}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -84,7 +84,7 @@ export default function WeddingCelebrations() {
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                   <span>GET DIRECTIONS</span>
-                </a>/ */}
+                </a>
 
 
               </div>

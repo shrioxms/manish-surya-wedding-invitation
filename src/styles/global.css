@@ -554,12 +554,12 @@ button {
 
 .ss-sd-day {
   font-family: var(--font-kicker);
-  font-size: 12.5px;
+  font-size: 13px;
   letter-spacing: 0.35em;
   text-transform: uppercase;
   color: #79654D;
   position: absolute;
-  top: 16%;
+  top: 10%;
   left: 0;
   width: 100%;
   text-align: center;
@@ -584,9 +584,9 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-size: 16px;
-  color: #79654D;
+  color: #d9cfcf;
   position: absolute;
-  top: 66%;
+  top: 55%;
   left: 0;
   width: 100%;
   text-align: center;
@@ -903,7 +903,7 @@ button {
 
 .ss-ev-name {
   font-family: var(--font-kicker);
-  font-size: 15px;
+  font-size: 16px;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--color-gold-deep);
@@ -924,7 +924,7 @@ button {
 
 .ss-ev-date {
   font-family: var(--font-serif);
-  font-size: 14.5px;
+  font-size: 16px;
   color: var(--color-text-dark);
   font-weight: 500;
   margin: 0 0 3px;
@@ -933,8 +933,9 @@ button {
 .ss-ev-time {
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 13.5px;
-  color: var(--color-text-muted);
+  font-size: 16px;
+  color: var(--color-text-dark);
+  /* color: var(--color-text-muted); */
   margin: 0 0 10px;
 }
 
@@ -945,11 +946,13 @@ button {
 .ss-ev-venue-label {
   display: block;
   font-family: var(--font-kicker);
-  font-size: 9.5px;
+  font-size: 11px;
   letter-spacing: 0.25em;
   text-transform: uppercase;
-  color: var(--color-text-light);
+  /* color: var(--color-text-light); */
+  color: var(--color-gold-deep);
   margin-bottom: 2px;
+  margin-top: 1rem;
 }
 
 .ss-ev-venue-name {
@@ -962,9 +965,10 @@ button {
 
 .ss-ev-venue-addr {
   font-family: var(--font-serif);
-  font-size: 12.5px;
+  font-size: 12px;
   font-style: italic;
-  color: var(--color-text-muted);
+  /* color: var(--color-text-muted); */
+  color: var(--color-text-dark);
   margin: 1px 0 0;
 }
 
