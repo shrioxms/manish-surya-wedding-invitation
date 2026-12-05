@@ -34,8 +34,8 @@ export const weddingConfig = {
     enabled: true,
     tapToOpenText: "TAP TO OPEN",
     waxSealImage: "/Wax-Seal.png",
-    envelopeTexture: "/welcome-bg.webp",
-    envelopeVideo: "/welcome-bg.mp4",
+    envelopeTexture: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/IMG-20261127-WA0008-trOGPRW5SmVBr8MI0Q0IG2novH49Ff.jpg",
+    envelopeVideo: "/mandap-welcome.mp4",
   },
 
   // --- INVITATION MESSAGE SECTION ---

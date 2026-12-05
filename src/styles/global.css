@@ -134,29 +134,59 @@ button {
   overflow: hidden;
 }
 
-#weiOverlay img {
-  position: absolute;
-  top: 0;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100%;
-  max-width: 460px;
-  height: 100%;
-  object-fit: cover;
-  pointer-events: none;
-}
-
+#weiOverlay img,
 .wei-video {
   position: absolute;
   top: 0;
   left: 50%;
   transform: translateX(-50%);
   width: 100%;
-  max-width: 460px;
+  max-width: 720px;
   height: 100%;
-  object-fit: cover;
-  z-index: 2;
+  object-fit: contain;
   pointer-events: none;
+}
+
+#weiOverlay .wei-image-hidden {
+  opacity: 0;
+}
+
+.wei-video {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.wei-video-visible {
+  opacity: 1;
+}
+
+.wei-open-button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 3;
+}
+
+.wei-open-button:focus-visible,
+.wei-skip:focus-visible {
+  outline: 2px solid var(--color-burgundy);
+  outline-offset: -4px;
+}
+
+.wei-skip {
+  position: absolute;
+  right: 24px;
+  bottom: 24px;
+  z-index: 3;
+  padding: 10px 16px;
+  border: 1px solid var(--color-burgundy);
+  border-radius: 30px;
+  background: var(--color-ivory);
+  color: var(--color-burgundy);
+  font-family: var(--font-kicker);
+  font-size: 14px;
 }
 
 .wei-tap-wrap {
@@ -175,6 +205,8 @@ button {
 .wei-chevron {
   animation: weiChevron 1.6s ease-in-out infinite;
   color: var(--color-text-muted);
+  font-size: 24px;
+  line-height: 1;
 }
 
 .wei-tap-label {
