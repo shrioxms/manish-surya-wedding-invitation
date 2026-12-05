@@ -33,7 +33,7 @@ export const weddingConfig = {
   envelopeCover: {
     enabled: true,
     tapToOpenText: "TAP TO OPEN",
-    waxSealImage: "/wax-seal.webp",
+    waxSealImage: "/Wax-Seal.png",
     envelopeTexture: "/welcome-bg.webp",
     envelopeVideo: "/welcome-bg.mp4",
   },
@@ -200,7 +200,7 @@ export const weddingConfig = {
     deadlineText: "Please let us know by",
     deadlineDate: "20 November 2026",
     envelopeTexture: "/envelope.webp",
-    waxSealImage: "/wax-seal.webp",
+    waxSealImage: "/Wax-Seal.png",
     options: {
       acceptText: "JOYFULLY ACCEPT",
       declineText: "REGRETFULLY DECLINE",
@@ -225,7 +225,7 @@ export const weddingConfig = {
     kicker: "OUR STORY",
     title: "Moments to treasure",
     subtitle: "Swipe left or right to turn the photo",
-    waxSealImage: "/wax-seal.webp",
+    waxSealImage: "/Wax-Seal.png",
     photos: [
       {
         id: 1,
