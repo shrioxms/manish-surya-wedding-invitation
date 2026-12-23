@@ -201,7 +201,7 @@ button {
 }
 
 .wei-opening {
-  animation: weiFadeOut 1s forwards ease-in-out;
+  animation: weiFadeOut 3s forwards ease-in-out;
   pointer-events: none;
 }
 
